@@ -14,11 +14,10 @@ export const profile = {
   email: 'contact.badhandas@gmail.com',
   github: 'https://github.com/badhan7700',
   linkedin: 'https://www.linkedin.com/in/badhandas01/',
-  // Put your CV at public/cv.pdf and set cvUrl: './cv.pdf'.
-  // Leave it empty to hide every CV button.
-  cvUrl: '',
+  // CV lives at public/cv.pdf. Leave cvUrl empty to hide every CV button.
+  cvUrl: './Badhan_Das.pdf',
   // Small link above the headline. Set to null to hide.
-  banner: { label: 'Thesis', text: 'Defending my research on Bangla handwriting recognition, Nov 2026', href: '#research' },
+  banner: { label: 'Thesis', text: 'Defended my research on Bangla handwriting recognition, Nov 2026', href: '#research' },
 }
 
 export const about = {
@@ -105,7 +104,7 @@ export const projects = [
     stack: ['React', 'Node.js', 'MongoDB'],
     category: 'web',
     featured: true,
-    github: 'https://github.com/badhan7700',
+    github: 'https://github.com/badhan7700/FloodGuard',
     live: '',
     image: '',
   },
@@ -117,8 +116,17 @@ export const projects = [
     stack: ['React Native', 'Supabase'],
     category: 'mobile',
     featured: true,
-    github: 'https://github.com/badhan7700',
+    github: 'https://github.com/badhan7700/breez-plus',
     live: '',
+    image: '',
+  },
+  {
+    title: 'Krishi',
+    summary: 'Bangla web app for farmers, with sections for weather, crop storage tips and personal crop tracking. In progress.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS'],
+    category: 'web',
+    featured: false,
+    github: 'https://github.com/badhan7700/krishi',
     image: '',
   },
   {
@@ -127,7 +135,7 @@ export const projects = [
     stack: ['Embedded C', 'RFID', 'Servo'],
     category: 'hardware',
     featured: false,
-    github: 'https://github.com/badhan7700',
+    github: '',
     image: '',
   },
   {
@@ -136,7 +144,7 @@ export const projects = [
     stack: ['C / C++', 'File I/O'],
     category: 'hardware',
     featured: false,
-    github: 'https://github.com/badhan7700',
+    github: '',
     image: '',
   },
 ]
@@ -148,7 +156,7 @@ export const research = {
   facts: [
     ['Full title', 'An Empirical Study on the Degradation Limits of Bangla Handwritten Text Recognition Architectures under Synthetic Image Damage'],
     ['Where', 'East Delta University'],
-    ['Defence', 'November 2026'],
+    ['Defended', 'November 2026'],
   ],
   link: '', // paper or repo link, once it is public
 }
